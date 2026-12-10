@@ -83,6 +83,86 @@
   }
 
   @keyframes blink { 50% { opacity: 0; } }
+
+  /* Featured projects */
+  .project-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 0.85rem;
+    margin: 0.75rem 0 1.5rem;
+  }
+
+  .project-card {
+    display: block;
+    background: #0a100a;
+    border: 1px solid var(--dim);
+    border-radius: 6px;
+    padding: 1rem;
+    text-decoration: none;
+    color: inherit;
+    transition: border-color 0.2s ease, transform 0.2s ease;
+  }
+
+  .project-card:hover,
+  .project-card:focus-visible {
+    border-color: var(--green);
+    transform: translateY(-3px);
+    outline: none;
+  }
+
+  .card-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.5rem;
+  }
+
+  .card-index { color: #6f9f6f; font-size: 0.72rem; }
+
+  .card-status {
+    font-size: 0.62rem;
+    letter-spacing: 0.08em;
+    padding: 0.15rem 0.4rem;
+    border-radius: 3px;
+    border: 1px solid currentColor;
+  }
+
+  .card-status.live { color: var(--green); }
+  .card-status.research { color: #4da6ff; }
+  .card-status.paused { color: #d4a72c; }
+
+  .project-card h3 {
+    color: var(--green);
+    font-size: 0.95rem;
+    margin: 0 0 0.45rem;
+    border: none;
+  }
+
+  .project-card p {
+    color: #a8bda8;
+    font-size: 0.8rem;
+    line-height: 1.5;
+    margin: 0 0 0.7rem;
+  }
+
+  .card-meta {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 0.8rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem;
+  }
+
+  .card-meta li {
+    font-size: 0.66rem;
+    color: #6f9f6f;
+    border: 1px solid var(--dim);
+    border-radius: 3px;
+    padding: 0.1rem 0.4rem;
+  }
+
+  .card-link { color: var(--green); font-size: 0.72rem; }
 </style>
 </head>
 <body>
@@ -105,6 +185,101 @@
       media infrastructure. Focused on shipping useful tools and
       documenting the process.
     </p>
+
+    <p class="prompt">root@obi1web3:~$ cd ~/featured</p>
+    <div class="project-grid">
+
+      <a class="project-card" href="https://github.com/Obi1Web3/DATAGRAM-NETWORK-CLI" target="_blank" rel="noopener">
+        <div class="card-head">
+          <span class="card-index">01</span>
+          <span class="card-status live">SHIPPED</span>
+        </div>
+        <h3>Datagram Network CLI</h3>
+        <p>Cross-platform DePIN node readiness diagnostics for Linux and Windows, with an upstream pull request to the original project.</p>
+        <ul class="card-meta">
+          <li>v0.2.0-alpha</li>
+          <li>Upstream PR #1</li>
+          <li>Bash + PowerShell</li>
+        </ul>
+        <span class="card-link">open repo &rarr;</span>
+      </a>
+
+      <a class="project-card" href="https://github.com/Obi1Web3/applied-security-and-dev-labs" target="_blank" rel="noopener">
+        <div class="card-head">
+          <span class="card-index">02</span>
+          <span class="card-status live">ACTIVE</span>
+        </div>
+        <h3>Applied Security &amp; Dev Labs</h3>
+        <p>Hands-on labs covering production deployment, automated reconnaissance, and MCP trading agents.</p>
+        <ul class="card-meta">
+          <li>3 structured labs</li>
+          <li>CI/CD + recon</li>
+          <li>Next.js + Python</li>
+        </ul>
+        <span class="card-link">open repo &rarr;</span>
+      </a>
+
+      <a class="project-card" href="https://github.com/Obi1Web3/humanity-sybil-starter" target="_blank" rel="noopener">
+        <div class="card-head">
+          <span class="card-index">03</span>
+          <span class="card-status live">VERIFIED</span>
+        </div>
+        <h3>Humanity Sybil Starter</h3>
+        <p>Proof-of-humanity authentication with OAuth 2.0 PKCE and on-chain one-human, one-claim gating.</p>
+        <ul class="card-meta">
+          <li>Humanity Testnet</li>
+          <li>Chain ID 7080969</li>
+          <li>Verified contract</li>
+        </ul>
+        <span class="card-link">open repo &rarr;</span>
+      </a>
+
+      <a class="project-card" href="https://github.com/Obi1Web3/lordship-stREALMS" target="_blank" rel="noopener">
+        <div class="card-head">
+          <span class="card-index">04</span>
+          <span class="card-status research">RESEARCH</span>
+        </div>
+        <h3>lordship-stREALMS</h3>
+        <p>Solidity architecture inspection and contract sizing analysis for stRealms and veLords.</p>
+        <ul class="card-meta">
+          <li>BibliothecaDAO fork</li>
+          <li>Storage layout</li>
+          <li>Access control</li>
+        </ul>
+        <span class="card-link">open repo &rarr;</span>
+      </a>
+
+      <a class="project-card" href="https://github.com/Obi1Web3/delphi-evidence-miner" target="_blank" rel="noopener">
+        <div class="card-head">
+          <span class="card-index">05</span>
+          <span class="card-status live">10/10</span>
+        </div>
+        <h3>Delphi Evidence Miner</h3>
+        <p>Competition evidence pipeline delivering judged submissions across multiple prediction markets.</p>
+        <ul class="card-meta">
+          <li>10/10 accepted</li>
+          <li>9+ markets</li>
+          <li>0 strikes</li>
+        </ul>
+        <span class="card-link">open repo &rarr;</span>
+      </a>
+
+      <a class="project-card" href="https://github.com/Obi1Web3/brevis-arca-ai-workflow" target="_blank" rel="noopener">
+        <div class="card-head">
+          <span class="card-index">06</span>
+          <span class="card-status paused">CONFIGURED</span>
+        </div>
+        <h3>Brevis Arca AI Workflow</h3>
+        <p>Verifiable AI coding session workflow with identity linking and a USDC payout pipeline.</p>
+        <ul class="card-meta">
+          <li>Codex CLI</li>
+          <li>GitHub OAuth</li>
+          <li>USDC payouts</li>
+        </ul>
+        <span class="card-link">open repo &rarr;</span>
+      </a>
+
+    </div>
 
     <p class="prompt">root@obi1web3:~$ ls ~/links</p>
     <p>
