@@ -3,69 +3,68 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Obi1Web3 // Web3 Starter Kits &amp; AI DevRel Support</title>
+  <title>Obiwan Obibo // root@obi1web3:~/store</title>
   <style>
-    body { background: #0b0f14; color: #d8e1e8; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; max-width: 900px; margin: 40px auto; padding: 0 20px; line-height: 1.6; }
-    h1, h2, h3 { color: #58a6ff; }
-    .badge { display: inline-block; background: #162436; color: #58a6ff; border: 1px solid #2b4c7e; padding: 2px 8px; border-radius: 4px; font-size: 12px; }
-    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; margin: 24px 0; }
-    .card { background: #11161d; border: 1px solid #242f3d; border-radius: 8px; padding: 18px; }
-    .btn { display: inline-block; margin-top: 10px; background: #238636; color: #fff; padding: 8px 14px; border-radius: 6px; text-decoration: none; font-weight: 600; }
-    .chat { background: #11161d; border: 1px solid #242f3d; border-radius: 8px; padding: 18px; margin-top: 28px; }
-    input { width: 72%; padding: 10px; background: #0b0f14; border: 1px solid #30363d; color: #fff; border-radius: 6px; font-family: inherit; }
-    button { padding: 10px 16px; background: #1f6feb; color: #fff; border: none; border-radius: 6px; cursor: pointer; font-family: inherit; }
-    pre { background: #0b0f14; padding: 12px; border-radius: 6px; border: 1px solid #242f3d; white-space: pre-wrap; }
+    :root { --bg:#0b0e14; --surface:#111620; --border:#1e2633; --text:#d6deeb; --muted:#7f8c9d; --accent:#00ff9d; --tag-bg:rgba(0,255,157,0.1); }
+    * { box-sizing:border-box; }
+    body { margin:0; padding:2.5rem 1.25rem; background:var(--bg); color:var(--text); font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace; line-height:1.6; max-width:780px; margin-inline:auto; }
+    .prompt { color:var(--accent); margin-bottom:1rem; font-size:0.95rem; }
+    .prompt span { color:var(--muted); }
+    h1 { font-size:1.5rem; margin:0 0 0.5rem; }
+    p.subtitle { color:var(--muted); margin:0 0 2rem; font-size:0.95rem; }
+    .card { background:var(--surface); border:1px solid var(--border); border-radius:6px; padding:1.5rem; margin-bottom:1.5rem; }
+    .badge { display:inline-block; font-size:0.75rem; color:var(--accent); background:var(--tag-bg); padding:0.2rem 0.55rem; border-radius:4px; margin-bottom:0.75rem; letter-spacing:0.05em; }
+    .card h2 { margin:0 0 0.5rem; font-size:1.2rem; }
+    .card p { color:var(--muted); margin:0 0 1rem; font-size:0.92rem; }
+    ul.specs { list-style:none; padding:0; margin:0 0 1.25rem; display:flex; flex-wrap:wrap; gap:0.75rem 1.25rem; font-size:0.85rem; }
+    ul.specs li::before { content:"- "; color:var(--accent); }
+    .actions { display:flex; flex-wrap:wrap; gap:0.75rem; }
+    a.btn { display:inline-block; padding:0.55rem 1rem; border-radius:4px; text-decoration:none; font-size:0.88rem; font-weight:600; border:1px solid var(--accent); color:var(--bg); background:var(--accent); }
+    a.btn.secondary { background:transparent; color:var(--text); border-color:var(--border); }
+    a.btn.secondary:hover { border-color:var(--accent); color:var(--accent); }
+    footer { margin-top:3rem; padding-top:1.25rem; border-top:1px solid var(--border); font-size:0.88rem; }
+    footer a { color:var(--accent); text-decoration:none; margin-right:1rem; }
   </style>
 </head>
 <body>
-  <p><span class="badge">root@obi1web3:~$ ./store --mode=products+devrel</span></p>
-  <h1>Obi1Web3  Web3 Starter Kits &amp; Managed AI DevRel Support</h1>
-  <p>Production, zero-dependency codebases and AI-triaged technical community support for Solana, Gno.land, and EVM protocols.</p>
+  <div class="prompt">root@obi1web3:~$ <span>cd ~/store && ls -la</span></div>
+  <h1>Digital Toolkits &amp; Agent Kits</h1>
+  <p class="subtitle">Zero-dependency CLI utilities, verifiable agent skills, and Sybil-resistance blueprints. Free to download and audit.</p>
 
-  <h2>01 // Commercial Starter Kits ($0 Upfront Storefront)</h2>
-  <div class="grid">
-    <div class="card">
-      <h3>Solana Long-Tail &amp; SPL Risk Kit  $29</h3>
-      <p>Zero-dependency CoinGecko discovery + Solana RPC mint/freeze authority auditor + dark-mode HTML reporting.</p>
-      <a class="btn" href="https://github.com" target="_blank">Inspect Code / License</a>
-    </div>
-    <div class="card">
-      <h3>Gno.land Sybil-Gate &amp; Escrow Kit  $39</h3>
-      <p>Reusable Proof-of-Personhood AVL nullifier package, OAuth2 PKCE signer, and ugnot bounty escrow realm.</p>
-      <a class="btn" href="https://github.com" target="_blank">Inspect Code / License</a>
-    </div>
-    <div class="card">
-      <h3>Zero-Alloc Go Orderbook Engine  $49</h3>
-      <p>Fixed-point int64 matching engine benchmarked at 32.99 ns/op (0 allocs/op) with REST /order &amp; /tob gateway.</p>
-      <a class="btn" href="https://github.com" target="_blank">Inspect Code / License</a>
-    </div>
-  </div>
-
-  <h2>02 // Managed Protocol Support &amp; Custom RAG Bot ($400/mo)</h2>
   <div class="card">
-    <p>24/7 Discord &amp; Telegram technical support trained on your protocol docs + escalation by an active Web3 systems engineer.</p>
-    <a class="btn" href="https://t.me" target="_blank">Book Retainer on Telegram (@Obi1Web3)</a>
+    <span class="badge">01 FREE RELEASE &middot; v1.0.0</span>
+    <h2>Solana Agent &amp; SPL Risk Starter Kit</h2>
+    <p>Combines modular AI coding agent instructions (<code>SKILL.md</code>) with zero-dependency Python CLIs for SPL mint/freeze authority audits, Jupiter v1 quote checks, and long-tail token discovery.</p>
+    <ul class="specs">
+      <li>Python 3.9+ stdlib only</li>
+      <li>Agent SKILL.md included</li>
+      <li>SHA-256 verified</li>
+    </ul>
+    <div class="actions">
+      <a class="btn" href="https://github.com">download .zip (v1.0.0) &rarr;</a>
+      <a class="btn secondary" href="https://github.com">SHA256SUMS &amp; notes</a>
+    </div>
   </div>
 
-  <div class="chat">
-    <h3>Live DevRel Support Agent Preview (Local :8085 / Static Fallback)</h3>
-    <input id="q" placeholder="Ask about Solana SPL risk, Gno realms, orderbook latency, or pricing..." />
-    <button onclick="askAgent()">Ask Agent</button>
-    <pre id="out">Ready. Try asking: "How does Solana mintAuthority risk scanning work?"</pre>
+  <div class="card">
+    <span class="badge">02 FREE RELEASE &middot; v1.0.0</span>
+    <h2>Web3 Proof-of-Personhood &amp; OAuth2 PKCE Kit</h2>
+    <p>Reusable Sybil-resistance architecture combining OAuth 2.0 PKCE attestation signing with on-chain nullifier gating (Humanity Testnet &amp; Gno.land VM).</p>
+    <ul class="specs">
+      <li>OAuth 2.0 PKCE</li>
+      <li>Solidity + Gno</li>
+      <li>SHA-256 verified</li>
+    </ul>
+    <div class="actions">
+      <a class="btn" href="https://github.com">download .zip (v1.0.0) &rarr;</a>
+      <a class="btn secondary" href="https://github.com">SHA256SUMS &amp; notes</a>
+    </div>
   </div>
 
-  <script>
-    async function askAgent() {
-      const q = document.getElementById('q').value;
-      const out = document.getElementById('out');
-      try {
-        const res = await fetch('http://localhost:8085/ask?q=' + encodeURIComponent(q));
-        const data = await res.json();
-        out.textContent = '[' + data.matched_topic + '] ' + data.answer;
-      } catch (e) {
-        out.textContent = '[offline-kb] Start local Go agent (go run ./support-agent) or message @Obi1Web3 on Telegram for instant support.';
-      }
-    }
-  </script>
+  <footer>
+    <div class="prompt">root@obi1web3:~$ <span>cd ~</span></div>
+    <a href="./index.html">&larr; portfolio</a>
+    <a href="./services.html">services &amp; retainers</a>
+  </footer>
 </body>
 </html>
