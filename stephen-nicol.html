@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stephen Nicol — Experimental Realist Painter &amp; Fine Art Archive</title>
+  <style>
+    :root { --bg:#0b0e14; --surface:#111620; --border:#1e2633; --text:#d6deeb; --muted:#7f8c9d; --accent:#00ff9d; --tag-bg:rgba(0,255,157,0.1); }
+    * { box-sizing:border-box; }
+    body { margin:0; padding:2.5rem 1.25rem; background:var(--bg); color:var(--text); font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace; line-height:1.6; max-width:1100px; margin-inline:auto; }
+    a { color:var(--accent); text-decoration:none; }
+    a:hover { text-decoration:underline; }
+    .prompt { color:var(--accent); margin-bottom:1rem; font-size:.95rem; }
+    .prompt span,.muted { color:var(--muted); }
+    h1 { font-size:clamp(1.45rem,4vw,2.2rem); line-height:1.3; margin:0 0 .5rem; }
+    h2 { font-size:1.25rem; margin:0 0 1rem; }
+    .subtitle { color:var(--muted); margin:0 0 1rem; }
+    .card { background:var(--surface); border:1px solid var(--border); border-radius:6px; padding:1.35rem; margin-bottom:1.5rem; }
+    .badge { display:inline-block; font-size:.75rem; color:var(--accent); background:var(--tag-bg); padding:.25rem .6rem; border-radius:4px; margin-bottom:.8rem; }
+    .hero { border-color:var(--accent); }
+    .gallery { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr)); gap:1rem; }
+    .art-card { background:var(--surface); border:1px solid var(--border); border-radius:6px; overflow:hidden; }
+    .artwork-frame { position:relative; aspect-ratio:4/3; background:#080b10; display:grid; place-items:center; overflow:hidden; }
+    .artwork-frame img { display:block; width:100%; height:100%; object-fit:cover; user-select:none; -webkit-user-select:none; -webkit-user-drag:none; pointer-events:none; }
+    .art-shield { position:absolute; inset:0; z-index:2; background:transparent; }
+    .image-unavailable { padding:1rem; text-align:center; color:var(--muted); font-size:.8rem; }
+    .art-info { padding:1rem; }
+    .art-info h3 { margin:0 0 .75rem; font-size:1rem; }
+    .actions { display:flex; flex-wrap:wrap; gap:.55rem; }
+    .btn { display:inline-block; padding:.5rem .75rem; border-radius:4px; border:1px solid var(--accent); color:var(--accent); font-size:.78rem; font-weight:600; }
+    .btn.primary { color:var(--bg); background:var(--accent); }
+    .cv-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem; }
+    .cv-block { background:rgba(255,255,255,.02); border:1px solid var(--border); border-radius:5px; padding:1rem; }
+    .cv-block h3 { color:var(--accent); font-size:.95rem; margin:0 0 .65rem; }
+    .cv-block ul { list-style:none; padding:0; margin:0; font-size:.82rem; }
+    .cv-block li { margin:.4rem 0; }
+    .cv-block li::before { content:'- '; color:var(--accent); }
+    .trade { border-color:var(--accent); }
+    footer { margin-top:3rem; padding-top:1.25rem; border-top:1px solid var(--border); font-size:.88rem; }
+    footer a { margin-right:1rem; }
+    @media (max-width:700px) { .cv-grid { grid-template-columns:1fr; } }
+    @media print { .artwork-frame img { display:none !important; } body { background:white; color:#111; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="prompt">root@obi1web3:~$ <span>cat ~/artists/stephen-nicol.txt</span></div>
+    <section class="card hero">
+      <span class="badge">© Stephen Nicol · Copyright Protected Preview Archive (High-Resolution Originals Restricted)</span>
+      <h1>Stephen Nicol — Experimental Realist Painter &amp; Fine Art Archive</h1>
+      <p class="subtitle">40+ Years of International Exhibitions · Commissions · Original Works</p>
+      <p>Born in 1952, Stephen Nicol studied Fine Art at Birmingham College of Art, earning a B.A. in Fine Art (Painting &amp; Drawing) from Birmingham University (1974–77), after completing a Foundation Course at Worthing College of Art &amp; Design (1970–71). He has lived and exhibited across the UK, USA, France, Spain, the Netherlands, Thailand, South Korea, Vietnam, Nepal, Cambodia, and Sudan.</p>
+      <p>The Birmingham Evening Post art critic described his paintings as “stills from continuing dramas.” Nicol’s work includes monochromatic and dual-image compositions, often crossed by transparent veils of colour. His influences include Rembrandt, Goya, Fragonard, Rubens, Frans Hals, Vermeer, Edward Hopper, Modigliani, Van Gogh, Gauguin, and Toulouse-Lautrec, alongside the writers Joseph Conrad and George Orwell.</p>
+    </section>
+  </header>
+
+  <main>
+    <div class="prompt">root@obi1web3:~$ <span>ls ~/archive/featured-works</span></div>
+    <section class="gallery" aria-label="Curated works">
+      <article class="art-card"><div class="artwork-frame"><img src="./assets/images/stephen-nicol/work-01.webp" alt="Stephen Nicol artwork 1" loading="lazy" draggable="false" /><span class="art-shield" aria-hidden="true"></span></div><div class="art-info"><h3>1. London Shepards Square</h3><div class="actions"><a class="btn primary" href="https://m.me" target="_blank" rel="noopener">Inquire on Messenger →</a><a class="btn" href="https://www.facebook.com/stephen.nicol.184" target="_blank" rel="noopener">Facebook fallback</a><a class="btn" href="https://wa.me/?text=London%20Shepards%20Square%22" target="_blank" rel="noopener">WhatsApp Price Inquiry →</a></div></div></article>
+      <article class="art-card"><div class="artwork-frame"><img src="./assets/images/stephen-nicol/work-02.webp" alt="Stephen Nicol artwork 2" loading="lazy" draggable="false" /><span class="art-shield" aria-hidden="true"></span></div><div class="art-info"><h3>2. Westminster Bus Stop</h3><div class="actions"><a class="btn primary" href="https://m.me" target="_blank" rel="noopener">Inquire on Messenger →</a><a class="btn" href="https://www.facebook.com/stephen.nicol.184" target="_blank" rel="noopener">Facebook fallback</a><a class="btn" href="https://wa.me/?text=Westminster%20Bus%20Stop%22" target="_blank" rel="noopener">WhatsApp Price Inquiry →</a></div></div></article>
+      <article class="art-card"><div class="artwork-frame"><img src="./assets/images/stephen-nicol/work-03.webp" alt="Stephen Nicol artwork 3" loading="lazy" draggable="false" /><span class="art-shield" aria-hidden="true"></span></div><div class="art-info"><h3>3. Jin in Suwon, S. Korea</h3><div class="actions"><a class="btn primary" href="https://m.me" target="_blank" rel="noopener">Inquire on Messenger →</a><a class="btn" href="https://www.facebook.com/stephen.nicol.184" target="_blank" rel="noopener">Facebook fallback</a><a class="btn" href="https://wa.me/?text=Jin%20in%20Suwon%2C%20S.%20Korea%22" target="_blank" rel="noopener">WhatsApp Price Inquiry →</a></div></div></article>
+      <article class="art-card"><div class="artwork-frame"><img src="./assets/images/stephen-nicol/work-04.webp" alt="Stephen Nicol artwork 4" loading="lazy" draggable="false" /><span class="art-shield" aria-hidden="true"></span></div><div class="art-info"><h3>4. Siem Reap 1 L</h3><div class="actions"><a class="btn primary" href="https://m.me" target="_blank" rel="noopener">Inquire on Messenger →</a><a class="btn" href="https://www.facebook.com/stephen.nicol.184" target="_blank" rel="noopener">Facebook fallback</a><a class="btn" href="https://wa.me/?text=Siem%20Reap%201%20L%22" target="_blank" rel="noopener">WhatsApp Price Inquiry →</a></div></div></article>
+      <article class="art-card"><div class="artwork-frame"><img src="./assets/images/stephen-nicol/work-05.webp" alt="Stephen Nicol artwork 5" loading="lazy" draggable="false" /><span class="art-shield" aria-hidden="true"></span></div><div class="art-info"><h3>5. East Entrance to the Bayon, Angkor</h3><div class="actions"><a class="btn primary" href="https://m.me" target="_blank" rel="noopener">Inquire on Messenger →</a><a class="btn" href="https://www.facebook.com/stephen.nicol.184" target="_blank" rel="noopener">Facebook fallback</a><a class="btn" href="https://wa.me/?text=East%20Entrance%20to%20the%20Bayon%2C%20Angkor%22" target="_blank" rel="noopener">WhatsApp Price Inquiry →</a></div></div></article>
+      <article class="art-card"><div class="artwork-frame"><img src="./assets/images/stephen-nicol/work-06.webp" alt="Stephen Nicol artwork 6" loading="lazy" draggable="false" /><span class="art-shield" aria-hidden="true"></span></div><div class="art-info"><h3>6. Gua Musang 11</h3><div class="actions"><a class="btn primary" href="https://m.me" target="_blank" rel="noopener">Inquire on Messenger →</a><a class="btn" href="https://www.facebook.com/stephen.nicol.184" target="_blank" rel="noopener">Facebook fallback</a><a class="btn" href="https://wa.me/?text=Gua%20Musang%2011%22" target="_blank" rel="noopener">WhatsApp Price Inquiry →</a></div></div></article>
+      <article class="art-card"><div class="artwork-frame"><img src="./assets/images/stephen-nicol/work-07.webp" alt="Stephen Nicol artwork 7" loading="lazy" draggable="false" /><span class="art-shield" aria-hidden="true"></span></div><div class="art-info"><h3>7. Lewes Station, Sussex, UK</h3><div class="actions"><a class="btn primary" href="https://m.me" target="_blank" rel="noopener">Inquire on Messenger →</a><a class="btn" href="https://www.facebook.com/stephen.nicol.184" target="_blank" rel="noopener">Facebook fallback</a><a class="btn" href="https://wa.me/?text=Lewes%20Station%2C%20Sussex%2C%20UK%22" target="_blank" rel="noopener">WhatsApp Price Inquiry →</a></div></div></article>
+      <article class="art-card"><div class="artwork-frame"><img src="./assets/images/stephen-nicol/work-08.webp" alt="Stephen Nicol artwork 8" loading="lazy" draggable="false" /><span class="art-shield" aria-hidden="true"></span></div><div class="art-info"><h3>8. Hoi-An Boat 1</h3><div class="actions"><a class="btn primary" href="https://m.me" target="_blank" rel="noopener">Inquire on Messenger →</a><a class="btn" href="https://www.facebook.com/stephen.nicol.184" target="_blank" rel="noopener">Facebook fallback</a><a class="btn" href="https://wa.me/?text=Hoi-An%20Boat%201%22" target="_blank" rel="noopener">WhatsApp Price Inquiry →</a></div></div></article>
+      <article class="art-card"><div class="artwork-frame"><img src="./assets/images/stephen-nicol/work-09.webp" alt="Stephen Nicol artwork 9" loading="lazy" draggable="false" /><span class="art-shield" aria-hidden="true"></span></div><div class="art-info"><h3>9. Hanoi, Vietnam</h3><div class="actions"><a class="btn primary" href="https://m.me" target="_blank" rel="noopener">Inquire on Messenger →</a><a class="btn" href="https://www.facebook.com/stephen.nicol.184" target="_blank" rel="noopener">Facebook fallback</a><a class="btn" href="https://wa.me/?text=Hanoi%2C%20Vietnam%22" target="_blank" rel="noopener">WhatsApp Price Inquiry →</a></div></div></article>
+    </section>
+
+    <div class="prompt" style="margin-top:2rem">root@obi1web3:~$ <span>cat ~/artists/stephen-nicol/cv.txt</span></div>
+    <section class="cv-grid" aria-label="Exhibitions, commissions and trade partnerships">
+      <article class="cv-block"><h3>Education &amp; Training</h3><ul><li>Birmingham College of Art — B.A. Fine Art/Painting &amp; Drawing, 1974–77</li><li>Worthing College of Art &amp; Design — Foundation Course, 1970–71</li></ul></article>
+      <article class="cv-block"><h3>Selected One-Man Shows (1978–2020)</h3><ul><li>Kings Rd Art House (Siem Reap, 2020)</li><li>“Keu Keu” Alternative Arts Festival (Seoul, 2016)</li><li>NOXA Itaewon (Seoul, 2015)</li><li>Suwon Science College &amp; Gallerie Guillame Gangnam-Gu (Seoul, 2011)</li><li>Gallery 31 (Ranong, Thailand, 2006)</li><li>Spring Festival, University of Suwon (2004)</li><li>GreenMan Gallery (Eastbourne, 2001)</li><li>GO Gallery (Amsterdam, 1999)</li><li>Galerie Baudelaire &amp; La Lieutenance (Honfleur, France, 1998)</li><li>Barons Gallery (Brighton, 1997)</li><li>Bonnie Wunderkind Gallery (Austin, TX, 1995)</li><li>Gallerie XY (Amsterdam, 1994)</li><li>Paddock Gallery (Lewes, 1993)</li><li>One-Off Gallery (Brighton, 1992)</li><li>Brazos Gallery &amp; University of Texas (Austin, TX, 1986–87)</li><li>Birmingham Evening Mail (UK, 1982)</li><li>Hotel Excelsior (Khartoum, Sudan, 1978)</li></ul></article>
+      <article class="cv-block"><h3>Selected Mixed Exhibitions (1975–2016)</h3><ul><li>International Arts Club (Seoul, 2003–16)</li><li>Go Gallery Mixed Show with Ronnie Wood (Amsterdam, 1998)</li><li>McCollough &amp; Dye Commissions (Clerkenwell Rd, London, 1998–2001)</li><li>Galerie Transparence (Montmartre, Paris, 1993–97)</li><li>“From Hiroshima to Belgrade” National Travelling Exhibition of Political Art (1993)</li><li>Javea Artists Co-Operative (Alicante, Spain, 1990)</li><li>Aberlitos Gallery (Dallas, TX, 1987)</li><li>Birmingham &amp; Lyon Twin Cities Exhibition (1983)</li><li>Winsor &amp; Newton Award (Coventry, 1977)</li><li>London Young Contemporaries (1975)</li></ul></article>
+      <article class="cv-block"><h3>Notable Commissions &amp; Collections (1978–2020)</h3><ul><li>Painting of the Butterfly Life Cycle (Banteay Srei Butterfly Centre, Siem Reap, 2019–20)</li><li>Por-Art Online Art Dealers &amp; Gallery (Seoul, 2012–17)</li><li>“Mohammed Ali” (McCollough &amp; Dye, London, 2001)</li><li>“London 2500 AD: After the Flood” Large Murals (Fortress Recording Studios, London EC1, 1999)</li><li>Famous Musicians (Go Gallery &amp; Stones Bar &amp; Café, Amsterdam, 1994–98)</li><li>Watercolours (ING Bank, Amsterdam, 1994)</li><li>Our Lady of Fatima Donated Commission to the Vatican (Rome, 1993)</li><li>Watercolours (IBM, Edinburgh, 1990)</li><li>Murals (Thundercloud Subs, Austin, TX, 1984–89)</li><li>Paintings featured in BBC Film “Starting Out” (1982)</li><li>UB40 Commissioned Artwork &amp; Paintings (1978–81)</li></ul></article>
+    </section>
+
+    <section class="card trade" style="margin-top:1.5rem">
+      <span class="badge">TRADE, INSTITUTIONAL &amp; COLLECTOR ACQUISITIONS</span>
+      <h2>Commissions &amp; direct acquisitions</h2>
+      <p>For Individual Buyers, Galleries, Art Agents &amp; Dealers, Casinos, Interior Decorators, Hotels, Restaurants, and Government Offices. Commission on sales and direct acquisitions welcomed.</p>
+      <div class="actions"><a class="btn primary" href="https://m.me" target="_blank" rel="noopener">Contact on Facebook Messenger →</a><a class="btn" href="https://wa.me/?text=Stephen%20Nicol%20commission%20and%20acquisition%20inquiry%22" target="_blank" rel="noopener">WhatsApp inquiry →</a></div>
+    </section>
+  </main>
+  <footer>
+    <div class="prompt">root@obi1web3:~$ <span>ls ~/links</span></div>
+    <a href="./index.html">portfolio</a><a href="./services.html">services</a>
+  </footer>
+  <script>
+    const gallery = document.querySelector('.gallery');
+    gallery.addEventListener('contextmenu', event => event.preventDefault());
+    gallery.addEventListener('dragstart', event => event.preventDefault());
+    document.addEventListener('keydown', event => {
+      if (!gallery.contains(event.target)) return;
+      const key = event.key.toLowerCase();
+      if ((event.ctrlKey && ['s', 'p', 'u'].includes(key)) || (event.ctrlKey && event.shiftKey && key === 'i')) event.preventDefault();
+    });
+  </script>
+</body>
+</html>
