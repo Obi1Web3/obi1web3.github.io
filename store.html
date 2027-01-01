@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Obiwan Obibo // root@obi1web3:~/store</title>
   <style>
-    :root { --bg:#0b0e14; --surface:#111620; --border:#1e2633; --text:#d6deeb; --muted:#7f8c9d; --accent:#00ff9d; --tag-bg:rgba(0,255,157,0.1); }
+    :root { --bg:#0b0e14; --surface:#111620; --border:#1e2633; --text:#d6deeb; --muted:#7f8c9d; --accent:#38bdf8; --tag-bg:rgba(56,189,248,0.1); }
     * { box-sizing:border-box; }
     body { margin:0; padding:2.5rem 1.25rem; background:var(--bg); color:var(--text); font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace; line-height:1.6; max-width:780px; margin-inline:auto; }
     .prompt { color:var(--accent); margin-bottom:1rem; font-size:0.95rem; }
@@ -24,7 +24,27 @@
     a.btn.secondary:hover { border-color:var(--accent); color:var(--accent); }
     footer { margin-top:3rem; padding-top:1.25rem; border-top:1px solid var(--border); font-size:0.88rem; }
     footer a { color:var(--accent); text-decoration:none; margin-right:1rem; }
+      body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      font-size: 16px;
+      line-height: 1.65;
+      color: #e2e8f0;
+      background: radial-gradient(circle at 50% 0%, #112645 0%, #070b14 65%);
+    }
+    h1, h2, h3 { color: #ffffff; letter-spacing: -0.015em; }
+    .prompt, .badge, code, pre { font-family: 'JetBrains Mono', 'Cascadia Code', monospace; }
+    .card, .kit-card {
+      background: #111a2e;
+      border-color: rgba(148, 163, 184, 0.22);
+      transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+    .card:hover, .kit-card:hover {
+      transform: translateY(-2px);
+      border-color: #38bdf8;
+      box-shadow: 0 10px 26px rgba(56, 189, 248, 0.12);
+    }
   </style>
+  <link rel="preconnect" href="https://googleapis.com"><link rel="preconnect" href="https://gstatic.com" crossorigin><link href="https://googleapis.com" rel="stylesheet">
 </head>
 <body>
   <div class="prompt">root@obi1web3:~$ <span>cd ~/store && ls -la</span></div>
