@@ -56,7 +56,11 @@
     @media (max-width: 860px) { .hero-grid, .cv-columns { grid-template-columns: 1fr; } }
     @media print { .artwork-frame img { display: none !important; } body { background: white; color: #111; } }
       .filter-bar { display:flex; flex-wrap:wrap; gap:0.5rem; margin:0 0 1.25rem; } .filter-btn { background:var(--card); border:1px solid var(--border); color:var(--muted); padding:0.42rem 0.78rem; border-radius:4px; font-family:inherit; font-size:0.75rem; cursor:pointer; } .filter-btn.active, .filter-btn:hover { border-color:var(--accent); color:var(--accent); background:rgba(0,255,157,0.06); }
+      body { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.65; }
+    .prompt, .catalog-meta, .filter-btn, nav a { font-family: 'JetBrains Mono', 'Cascadia Code', monospace; }
+    h1, h2, h3 { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; letter-spacing: -0.015em; }
   </style>
+  <link rel="preconnect" href="https://googleapis.com"><link rel="preconnect" href="https://gstatic.com" crossorigin><link href="https://googleapis.com" rel="stylesheet">
 </head>
 <body>
   <nav class="topnav">
