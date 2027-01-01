@@ -181,7 +181,66 @@
     .p-filter.active, .p-filter:hover { border-color: #38bdf8; color: #38bdf8; background: rgba(56, 189, 248, 0.12); }
     .project-card { transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease; }
     .project-card:hover { transform: translateY(-3px); border-color: #38bdf8; box-shadow: 0 10px 26px rgba(56, 189, 248, 0.14); }
+      :root {
+      --bg: #070b14;
+      --panel: #0d1424;
+      --green: #38bdf8;
+      --dim: #263854;
+      --text: #f1f5f9;
+    }
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      font-size: 16px;
+      line-height: 1.65;
+      color: #e2e8f0;
+      background: radial-gradient(circle at 50% 0%, #112645 0%, #070b14 65%);
+    }
+    .terminal {
+      width: min(1120px, 100%);
+      padding: 2.25rem;
+      background: rgba(13, 20, 36, 0.96);
+      border: 1px solid rgba(56, 189, 248, 0.4);
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.55), 0 0 40px rgba(56, 189, 248, 0.12);
+    }
+    .prompt, .card-index, .card-status, .card-meta li, .p-filter {
+      font-family: 'JetBrains Mono', 'Cascadia Code', monospace;
+    }
+    h1 {
+      font-size: clamp(2rem, 4vw, 2.75rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: #ffffff;
+      margin: 0.25rem 0 0.4rem;
+    }
+    .muted { font-size: 1.05rem; color: #94a3b8; font-weight: 500; }
+    .project-grid { gap: 1.25rem; }
+    .project-card {
+      background: #111a2e;
+      border: 1px solid rgba(148, 163, 184, 0.22);
+      padding: 1.35rem;
+      border-radius: 10px;
+    }
+    .project-card h3 {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: #ffffff;
+      margin: 0.65rem 0 0.45rem;
+      line-height: 1.35;
+    }
+    .project-card p {
+      font-size: 0.93rem;
+      line-height: 1.6;
+      color: #cbd5e1;
+    }
+    .card-link, .card-actions a {
+      font-size: 0.86rem;
+      font-weight: 700;
+      color: #38bdf8;
+    }
+    .stat-num { color: #fbbf24; font-size: 1.25rem; }
+    .stat-lbl { color: #cbd5e1; font-size: 0.74rem; font-weight: 600; }
   </style>
+  <link rel="preconnect" href="https://googleapis.com"><link rel="preconnect" href="https://gstatic.com" crossorigin><link href="https://googleapis.com" rel="stylesheet">
 </head>
 <body>
 <main class="terminal">
