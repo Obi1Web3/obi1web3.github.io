@@ -6,11 +6,11 @@
 <title>Obiwan Obibo // root@obi1web3</title>
 <style>
   :root {
-    --bg: #070b07;
-    --panel: #0b120b;
-    --green: #39ff14;
-    --dim: #1f5f1f;
-    --text: #c9ffc9;
+    --bg: #060a12;
+    --panel: #0b1220;
+    --green: #38bdf8;
+    --dim: #1e3a5f;
+    --text: #e2e8f0;
   }
 
   * { box-sizing: border-box; }
@@ -21,7 +21,7 @@
     display: grid;
     place-items: center;
     padding: 2rem;
-    background: radial-gradient(circle at 50% 0%, #102410 0%, var(--bg) 60%);
+    background: radial-gradient(circle at 50% 0%, #0f2942 0%, var(--bg) 60%);
     color: var(--text);
     font-family: "Cascadia Code", "Fira Code", monospace;
   }
@@ -31,7 +31,7 @@
     background: var(--panel);
     border: 1px solid var(--dim);
     border-radius: 10px;
-    box-shadow: 0 0 60px rgba(57, 255, 20, 0.13);
+    box-shadow: 0 0 60px rgba(56, 189, 248, 0.13);
     overflow: hidden;
   }
 
@@ -163,7 +163,25 @@
 
   .card-link { color: var(--green); font-size: 0.72rem; }
   .card-actions { display: flex; flex-wrap: wrap; gap: 0.9rem; align-items: center; }
-</style>
+    .terminal { box-shadow: 0 0 50px rgba(56, 189, 248, 0.14); border-color: rgba(56, 189, 248, 0.45); }
+    .stats-bar { display: grid; grid-template-columns: repeat(auto-fit, minmax(145px, 1fr)); gap: 0.65rem; margin: 1.15rem 0 0.4rem; }
+    .stat-pill { background: rgba(56, 189, 248, 0.06); border: 1px solid rgba(56, 189, 248, 0.28); border-radius: 6px; padding: 0.6rem 0.8rem; }
+    .stat-num { font-size: 1.1rem; font-weight: 800; color: #f59e0b; display: block; }
+    .stat-lbl { font-size: 0.7rem; color: #94a3b8; text-transform: uppercase; letter-spacing: 0.04em; }
+    .hero-cta-row { display: flex; flex-wrap: wrap; gap: 0.6rem; margin: 1rem 0 1.25rem; }
+    .hero-btn { display: inline-flex; align-items: center; gap: 0.4rem; padding: 0.5rem 0.9rem; border-radius: 5px; border: 1px solid #38bdf8; font-size: 0.78rem; font-weight: 700; text-decoration: none; transition: all 0.18s ease; }
+    .hero-btn.solid { background: linear-gradient(135deg, #38bdf8, #0284c7); color: #041019; border: none; }
+    .hero-btn.solid:hover { filter: brightness(1.1); }
+    .hero-btn.gold { border-color: #f59e0b; color: #f59e0b; background: rgba(245, 158, 11, 0.08); }
+    .hero-btn.gold:hover { background: rgba(245, 158, 11, 0.18); }
+    .cursor-blink { display: inline-block; width: 8px; height: 1.05em; background: #f59e0b; vertical-align: text-bottom; margin-left: 3px; animation: blink 1s steps(2, start) infinite; }
+    @keyframes blink { to { visibility: hidden; } }
+    .portfolio-filters { display: flex; flex-wrap: wrap; gap: 0.45rem; margin: 0.75rem 0 1rem; }
+    .p-filter { background: rgba(255,255,255,0.02); border: 1px solid var(--dim); color: #94a3b8; padding: 0.38rem 0.75rem; border-radius: 4px; font-family: inherit; font-size: 0.74rem; cursor: pointer; transition: all 0.15s ease; }
+    .p-filter.active, .p-filter:hover { border-color: #38bdf8; color: #38bdf8; background: rgba(56, 189, 248, 0.12); }
+    .project-card { transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease; }
+    .project-card:hover { transform: translateY(-3px); border-color: #38bdf8; box-shadow: 0 10px 26px rgba(56, 189, 248, 0.14); }
+  </style>
 </head>
 <body>
 <main class="terminal">
@@ -186,7 +204,26 @@
       documenting the process.
     </p>
 
+        <div style="font-size:0.84rem; color:#38bdf8; margin-top:0.65rem; font-weight:600;">&gt; Shipping: <span id="typewriterRole" style="color:#f59e0b;">Full-Stack E-Commerce Storefronts &amp; CMS</span><span class="cursor-blink"></span></div>
+    <div class="stats-bar">
+      <div class="stat-pill"><span class="stat-num">22+</span><span class="stat-lbl">Production Systems</span></div>
+      <div class="stat-pill"><span class="stat-num">10 / 10</span><span class="stat-lbl">Judged Audits Passed</span></div>
+      <div class="stat-pill"><span class="stat-num">65 / 65</span><span class="stat-lbl">Live Exchange Checks</span></div>
+      <div class="stat-pill"><span class="stat-num">30% OFF</span><span class="stat-lbl">Client Builds Live</span></div>
+    </div>
+    <div class="hero-cta-row">
+      <a class="hero-btn solid" href="services.html">Client Packages (30% Off) &rarr;</a>
+      <a class="hero-btn gold" href="https://obi1web3.github.io/global-english-academy/" target="_blank" rel="noopener">EdTech Video Academy &rarr;</a>
+      <a class="hero-btn gold" href="stephen-nicol.html">Fine Art Archive &rarr;</a>
+    </div>
+
     <p class="prompt">root@obi1web3:~$ cd ~/featured</p>
+    <div class="portfolio-filters" role="tablist" aria-label="Filter featured builds">
+      <button class="p-filter active" data-pfilter="all">All Systems (22)</button>
+      <button class="p-filter" data-pfilter="client">Client Storefronts &amp; EdTech</button>
+      <button class="p-filter" data-pfilter="ai">AI Agents &amp; Trading Systems</button>
+      <button class="p-filter" data-pfilter="web3">Web3 &amp; Security Audits</button>
+    </div>
     <div class="project-grid">
       <a class="project-card" href="https://github.com/Obi1Web3/icm-services/tree/audit/invariant-suites" target="_blank" rel="noopener"><div class="card-head"><span class="card-index">01</span><span class="card-status research">AUDIT</span></div><h3>Avalanche ICM Invariant Suites</h3><p>Stateful Foundry invariant and fuzzing harnesses auditing cross-chain Teleporter messaging, replay protection, and fee accounting.</p><ul class="card-meta"><li>Foundry Invariants</li><li>Cross-Chain ICM</li><li>Commit d77b29efe</li></ul><span class="card-link">open repo &rarr;</span></a>
 
