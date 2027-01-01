@@ -1,8 +1,9 @@
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>Obiwan Obibo // root@obi1web3</title>
 <style>
   :root {
@@ -239,280 +240,311 @@
     }
     .stat-num { color: #fbbf24; font-size: 1.25rem; }
     .stat-lbl { color: #cbd5e1; font-size: 0.74rem; font-weight: 600; }
+  
+    .project-grid {
+      display: grid !important;
+      grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+      gap: 1.25rem !important;
+      align-items: stretch;
+    }
+    .project-card {
+      display: flex !important;
+      flex-direction: column;
+      justify-content: space-between;
+      height: 100%;
+    }
+    @media (max-width: 760px) {
+      .project-grid { grid-template-columns: 1fr !important; }
+    }
   </style>
-  <link rel="preconnect" href="https://googleapis.com"><link rel="preconnect" href="https://gstatic.com" crossorigin><link href="https://googleapis.com" rel="stylesheet">
+<link href="https://googleapis.com" rel="preconnect"/><link crossorigin="" href="https://gstatic.com" rel="preconnect"/><link href="https://googleapis.com" rel="stylesheet"/>
 </head>
 <body>
 <main class="terminal">
-  <div class="bar">
-    <span class="dot"></span>
-    <span class="dot"></span>
-    <span class="dot"></span>
-  </div>
-
-  <div class="body">
-    <p class="prompt">root@obi1web3:~$ whoami</p>
-    <h1>Obiwan Obibo</h1>
-
-    <p class="muted">Builder &middot; Researcher &middot; Campaign Systems</p>
-
-    <p class="prompt">root@obi1web3:~$ cat mission.txt</p>
-    <p>
+<div class="bar">
+<span class="dot"></span>
+<span class="dot"></span>
+<span class="dot"></span>
+</div>
+<div class="body">
+<p class="prompt">root@obi1web3:~$ whoami</p>
+<h1>Obiwan Obibo</h1>
+<p class="muted">Builder · Researcher · Campaign Systems</p>
+<p class="prompt">root@obi1web3:~$ cat mission.txt</p>
+<p>
       Building AI agents, Web3 tooling, research systems, and campaign
       media infrastructure. Focused on shipping useful tools and
       documenting the process.
     </p>
-
-        <div style="font-size:0.84rem; color:#38bdf8; margin-top:0.65rem; font-weight:600;">&gt; Shipping: <span id="typewriterRole" style="color:#f59e0b;">Full-Stack E-Commerce Storefronts &amp; CMS</span><span class="cursor-blink"></span></div>
-    <div class="stats-bar">
-      <div class="stat-pill"><span class="stat-num">22+</span><span class="stat-lbl">Production Systems</span></div>
-      <div class="stat-pill"><span class="stat-num">10 / 10</span><span class="stat-lbl">Judged Audits Passed</span></div>
-      <div class="stat-pill"><span class="stat-num">65 / 65</span><span class="stat-lbl">Live Exchange Checks</span></div>
-      <div class="stat-pill"><span class="stat-num">30% OFF</span><span class="stat-lbl">Client Builds Live</span></div>
-    </div>
-    <div class="hero-cta-row">
-      <a class="hero-btn solid" href="services.html">Client Packages (30% Off) &rarr;</a>
-      <a class="hero-btn gold" href="https://obi1web3.github.io/global-english-academy/" target="_blank" rel="noopener">EdTech Video Academy &rarr;</a>
-      <a class="hero-btn gold" href="stephen-nicol.html">Fine Art Archive &rarr;</a>
-      <a class="hero-btn gold" href="https://youtu.be/wsfUpKQAztg" target="_blank" rel="noopener">RufTech Storefront &rarr;</a>
-    </div>
-
-    <p class="prompt">root@obi1web3:~$ cd ~/featured</p>
-    <div class="portfolio-filters" role="tablist" aria-label="Filter featured builds">
-      <button class="p-filter active" data-pfilter="all">All Systems (22)</button>
-      <button class="p-filter" data-pfilter="client">Client Storefronts &amp; EdTech</button>
-      <button class="p-filter" data-pfilter="ai">AI Agents &amp; Trading Systems</button>
-      <button class="p-filter" data-pfilter="web3">Web3 &amp; Security Audits</button>
-    </div>
-    <div class="project-grid">
+<div style="font-size:0.84rem; color:#38bdf8; margin-top:0.65rem; font-weight:600;">&gt; Shipping: <span id="typewriterRole" style="color:#f59e0b;">Full-Stack E-Commerce Storefronts &amp; CMS</span><span class="cursor-blink"></span></div>
+<div class="stats-bar">
+<div class="stat-pill"><span class="stat-num">22+</span><span class="stat-lbl">Production Systems</span></div>
+<div class="stat-pill"><span class="stat-num">10 / 10</span><span class="stat-lbl">Judged Audits Passed</span></div>
+<div class="stat-pill"><span class="stat-num">65 / 65</span><span class="stat-lbl">Live Exchange Checks</span></div>
+<div class="stat-pill"><span class="stat-num">30% OFF</span><span class="stat-lbl">Client Builds Live</span></div>
+</div>
+<div class="hero-cta-row">
+<a class="hero-btn solid" href="services.html">Client Packages (30% Off) →</a>
+<a class="hero-btn gold" href="https://obi1web3.github.io/global-english-academy/" rel="noopener" target="_blank">EdTech Video Academy →</a>
+<a class="hero-btn gold" href="stephen-nicol.html">Fine Art Archive →</a>
+<a class="hero-btn gold" href="https://youtu.be/wsfUpKQAztg" rel="noopener" target="_blank">RufTech Storefront →</a>
+</div>
+<p class="prompt">root@obi1web3:~$ cd ~/featured</p>
+<div aria-label="Filter featured builds" class="portfolio-filters" role="tablist">
+<button class="p-filter active" data-pfilter="all">All Systems (22)</button>
+<button class="p-filter" data-pfilter="client">Client Storefronts &amp; EdTech</button>
+<button class="p-filter" data-pfilter="ai">AI Agents &amp; Trading Systems</button>
+<button class="p-filter" data-pfilter="web3">Web3 &amp; Security Audits</button>
+</div>
+<div class="project-grid">
       <article class="project-card" data-pcat="client">
-        <div class="card-head"><span class="card-index">01</span><span class="card-status live">CLIENT BUILD</span></div>
-        <h3>Ruftech Aluminium Storefront &amp; CMS</h3>
-        <p>Full-stack industrial e-commerce storefront, interactive roof sheet/tile estimator, automated WebP asset pipeline, and self-service Admin CMS for Ruftech Aluminium Industries Ltd.</p>
-        <ul class="card-meta">
-          <li>Node.js + SQLite/MySQL</li>
-          <li>Interactive Roof Estimator</li>
-          <li>30% Off Global Offer</li>
-        </ul>
-        <div class="card-actions">
-          <a href="https://github.com/Obi1Web3/ruftech-store" target="_blank" rel="noopener">open repo &rarr;</a>
-      <article class="project-card" data-pcat="ai">
-        <div class="card-head"><span class="card-index">02</span><span class="card-status live">LIVE DEMO</span></div>
-        <h3>AI-Filtered Crypto Paper &amp; Demo Bot</h3>
-        <p>Deterministic EMA/RSI trend-following bot with fixed-risk position sizing, Gemini AI trade-veto filter, Kraken OHLC fallback, and automated GitHub Pages telemetry dashboard.</p>
-        <ul class="card-meta">
-          <li>Python + Gemini AI</li>
-          <li>0.5% Fixed-Risk Gate</li>
-          <li>Auto-Synced Pages UI</li>
-        </ul>
-        <div class="card-actions">
-          <a href="https://github.com/Obi1Web3/ai-trader-demo" target="_blank" rel="noopener">open repo &rarr;</a>
+<div class="card-head"><span class="card-index">01</span><span class="card-status live">CLIENT BUILD</span></div>
+<h3>Ruftech Aluminium Storefront &amp; CMS</h3>
+<p>Full-stack industrial e-commerce storefront, interactive roof sheet/tile estimator, automated WebP asset pipeline, and self-service Admin CMS for Ruftech Aluminium Industries Ltd.</p>
+<ul class="card-meta">
+<li>Node.js + SQLite/MySQL</li>
+<li>Interactive Roof Estimator</li>
+<li>30% Off Global Offer</li>
+</ul>
+<div class="card-actions">
+<a href="https://github.com/Obi1Web3/ruftech-store" rel="noopener" target="_blank">open repo →</a>
+</div></article>
       <article class="project-card" data-pcat="client">
-        <div class="card-head"><span class="card-index">03</span><span class="card-status live">FEATURED ARCHIVE</span></div>
-        <h3>Stephen Nicol Fine Art Archive</h3>
-        <p>Experimental realist painter’s international exhibition history, selected works, commissions, and acquisition inquiries.</p>
-        <ul class="card-meta">
-          <li>40+ Years Exhibiting</li>
-          <li>195 Featured Works</li>
-          <li>Trade &amp; Collector Inquiries</li>
-        </ul>
-        <div class="card-actions">
-          <a href="stephen-nicol.html">open archive &rarr;</a>
+<div class="card-head"><span class="card-index">02</span><span class="card-status live">LIVE DEMO</span></div>
+<h3>AI-Filtered Crypto Paper &amp; Demo Bot</h3>
+<p>Deterministic EMA/RSI trend-following bot with fixed-risk position sizing, Gemini AI trade-veto filter, Kraken OHLC fallback, and automated GitHub Pages telemetry dashboard.</p>
+<ul class="card-meta">
+<li>Python + Gemini AI</li>
+<li>0.5% Fixed-Risk Gate</li>
+<li>Auto-Synced Pages UI</li>
+</ul>
+<div class="card-actions">
+<a href="https://github.com/Obi1Web3/ai-trader-demo" rel="noopener" target="_blank">open repo →</a>
+</div></article>
       <article class="project-card" data-pcat="client">
-        <div class="card-head"><span class="card-index">04</span><span class="card-status live">EDTECH LMS</span></div>
-        <h3>Global English &amp; STEM Video Academy</h3>
-        <p>Turnkey CEFR Pre-A1/A1 ESL, Phonics, and Primary Science &amp; Maths video learning platform with multi-language WebVTT captions (EN/VI/KM), interactive quizzes, and B2B school license key gating.</p>
-        <ul class="card-meta">
-          <li>EN · Tiếng Việt · ខ្មែរ</li>
-          <li>Zero-PII School Keys</li>
-          <li>Automated MP4 Pipeline</li>
-        </ul>
-        <div class="card-actions">
-          <a href="https://obi1web3.github.io/global-english-academy/" target="_blank" rel="noopener">open academy &rarr;</a>
-      <a class="project-card" data-pcat="ai" href="https://github.com/Obi1Web3/icm-services/tree/audit/invariant-suites" target="_blank" rel="noopener"><div class="card-head"><span class="card-index">05</span><span class="card-status research">AUDIT</span></div><h3>Avalanche ICM Invariant Suites</h3><p>Stateful Foundry invariant and fuzzing harnesses auditing cross-chain Teleporter messaging, replay protection, and fee accounting.</p><ul class="card-meta"><li>Foundry Invariants</li><li>Cross-Chain ICM</li><li>Commit d77b29efe</li></ul><span class="card-link">open repo &rarr;</span></a>
-      <a class="project-card" data-pcat="web3" href="https://github.com/Obi1Web3/DATAGRAM-NETWORK-CLI" target="_blank" rel="noopener">
-        <div class="card-head">
-          <span class="card-index">06</span>
-          <span class="card-status live">SHIPPED</span>
-        </div>
-        <h3>Datagram Network CLI</h3>
-        <p>Cross-platform DePIN node readiness diagnostics for Linux and Windows, with an upstream pull request to the original project.</p>
-        <ul class="card-meta">
-          <li>v0.2.0-alpha</li>
-          <li>Upstream PR #1</li>
-          <li>Bash + PowerShell</li>
-        </ul>
-        <span class="card-link">open repo &rarr;</span>
-      </a>
-      <a class="project-card" data-pcat="ai" href="https://github.com/Obi1Web3/applied-security-and-dev-labs" target="_blank" rel="noopener">
-        <div class="card-head">
-          <span class="card-index">07</span>
-          <span class="card-status live">ACTIVE</span>
-        </div>
-        <h3>Applied Security &amp; Dev Labs</h3>
-        <p>Hands-on labs covering production deployment, automated reconnaissance, and MCP trading agents.</p>
-        <ul class="card-meta">
-          <li>3 structured labs</li>
-          <li>CI/CD + recon</li>
-          <li>Next.js + Python</li>
-        </ul>
-        <span class="card-link">open repo &rarr;</span>
-      </a>
-      <a class="project-card" data-pcat="ai" href="https://github.com/Obi1Web3/humanity-sybil-starter" target="_blank" rel="noopener">
-        <div class="card-head">
-          <span class="card-index">08</span>
-          <span class="card-status live">VERIFIED</span>
-        </div>
-        <h3>Humanity Sybil Starter</h3>
-        <p>Proof-of-humanity authentication with OAuth 2.0 PKCE and on-chain one-human, one-claim gating.</p>
-        <ul class="card-meta">
-          <li>Humanity Testnet</li>
-          <li>Chain ID 7080969</li>
-          <li>Verified contract</li>
-        </ul>
-        <span class="card-link">open repo &rarr;</span>
-      </a>
-      <a class="project-card" data-pcat="web3" href="https://github.com/Obi1Web3/lordship-stREALMS" target="_blank" rel="noopener">
-        <div class="card-head">
-          <span class="card-index">09</span>
-          <span class="card-status research">RESEARCH</span>
-        </div>
-        <h3>lordship-stREALMS</h3>
-        <p>Solidity architecture inspection and contract sizing analysis for stRealms and veLords.</p>
-        <ul class="card-meta">
-          <li>BibliothecaDAO fork</li>
-          <li>Storage layout</li>
-          <li>Access control</li>
-        </ul>
-        <span class="card-link">open repo &rarr;</span>
-      </a>
-      <a class="project-card" data-pcat="ai" href="https://github.com/Obi1Web3/delphi-evidence-miner" target="_blank" rel="noopener">
-        <div class="card-head">
-          <span class="card-index">10</span>
-          <span class="card-status live">10/10</span>
-        </div>
-        <h3>Delphi Evidence Miner</h3>
-        <p>Competition evidence pipeline delivering judged submissions across multiple prediction markets.</p>
-        <ul class="card-meta">
-          <li>10/10 accepted</li>
-          <li>9+ markets</li>
-          <li>0 strikes</li>
-        </ul>
-        <span class="card-link">open repo &rarr;</span>
-      </a>
-      <a class="project-card" data-pcat="ai" href="https://github.com/Obi1Web3/brevis-arca-ai-workflow" target="_blank" rel="noopener">
-        <div class="card-head">
-          <span class="card-index">11</span>
-          <span class="card-status paused">CONFIGURED</span>
-        </div>
-        <h3>Brevis Arca AI Workflow</h3>
-        <p>Verifiable AI coding session workflow with identity linking and a USDC payout pipeline.</p>
-        <ul class="card-meta">
-          <li>Codex CLI</li>
-          <li>GitHub OAuth</li>
-          <li>USDC payouts</li>
-        </ul>
-        <span class="card-link">open repo &rarr;</span>
-      </a>
-      <a class="project-card" data-pcat="ai" href="https://github.com/Obi1Web3/sol-longtail-radar" target="_blank" rel="noopener">
-        <div class="card-head">
-          <span class="card-index">12</span>
-          <span class="card-status shipped">SHIPPED</span>
-        </div>
-        <h3>sol-longtail-radar</h3>
-        <p>Zero-dependency CoinGecko &times; Solana long-tail token discovery and on-chain SPL authority risk scanner.</p>
-        <ul class="card-meta">
-          <li>CoinGecko + RPC</li>
-          <li>SPL risk audit</li>
-          <li>Python stdlib</li>
-        </ul>
-        <span class="card-link">open repo &rarr;</span>
-      </a>
-      <a class="project-card" data-pcat="web3" href="https://github.com/Obi1Web3/gno-sybil-gate" target="_blank" rel="noopener">
-        <div class="card-head">
-          <span class="card-index">13</span>
-          <span class="card-status verified">GRANT PR #21</span>
-        </div>
-        <h3>gno-sybil-gate</h3>
-        <p>Reusable Proof-of-Personhood Gno package (p/sybilgate), PKCE attestation signer, and DAO governance realm.</p>
-        <ul class="card-meta">
-          <li>gno.land VM</li>
-          <li>OAuth2 PKCE</li>
-          <li>AVL nullifiers</li>
-        </ul>
-        <span class="card-link">open repo &rarr;</span>
-      </a>
-      <a class="project-card" data-pcat="ai" href="https://github.com/Obi1Web3/daejin-dogeos-oracle-wrapper" target="_blank" rel="noopener">
-        <div class="card-head">
-          <span class="card-index">14</span>
-          <span class="card-status live">LIVE SYNC</span>
-        </div>
-        <h3>Daejin &amp; DogeOS Wrapper</h3>
-        <p>Automated multi-wallet telemetry ledger and DogeOS Chiky&#363; Testnet oracle-anchored prediction market verifier.</p>
-        <ul class="card-meta">
-          <li>Chain ID 6281971</li>
-          <li>TypeScript + Python</li>
-          <li>GitHub Actions</li>
-        </ul>
-        <span class="card-link">open repo &rarr;</span>
-      </a>
-      <a class="project-card" data-pcat="ai" href="https://github.com/Obi1Web3/solana-ai-kit-skill" target="_blank" rel="noopener">
-        <div class="card-head">
-          <span class="card-index">15</span>
-          <span class="card-status shipped">SHIPPED</span>
-        </div>
-        <h3>Solana DeFi &amp; Risk Skill</h3>
-        <p>Modular SKILL.md and zero-dependency Python CLI for AI coding agents to audit SPL mints and Jupiter quotes.</p>
-        <ul class="card-meta">
-          <li>Agent SKILL.md</li>
-          <li>Jupiter v1</li>
-          <li>Zero-dep CLI</li>
-        </ul>
-        <span class="card-link">open repo &rarr;</span>
-      </a>
-      <a class="project-card" data-pcat="ai" href="https://github.com/Obi1Web3/stellar-agent-gate" target="_blank" rel="noopener">
-        <div class="card-head">
-          <span class="card-index">16</span>
-          <span class="card-status live">APPROVED</span>
-        </div>
-        <h3>stellar-agent-gate</h3>
-        <p>Sybil-protected AI agent bounty settlement and x402 payment gate with SHA-256 scoped nullifiers on Stellar Testnet.</p>
-        <ul class="card-meta">
-          <li>Stellar Testnet</li>
-          <li>x402 + Go SDK</li>
-          <li>DoraHacks Approved</li>
-        </ul>
-        <span class="card-link">open repo &rarr;</span>
-      </a>
-      <article class="project-card" data-pcat="web3"><div class="card-head"><span class="card-index">17</span><span class="card-status live">LIVE DEMO</span></div><h3>Bytex Go Orderbook</h3><p>Deterministic, thread-safe limit order book and price-time matching engine in Go with HTTP Top-of-Book API.</p><ul class="card-meta"><li>0 B/op (0 allocs)</li><li>65,536 Price Ticks</li><li>Go HTTP :8084</li></ul><div class="card-actions"><a href="https://github.com/Obi1Web3/bytex-go-orderbook" target="_blank" rel="noopener">open repo &rarr;</a>
-      <article class="project-card" data-pcat="ai"><div class="card-head"><span class="card-index">18</span><span class="card-status live">LIVE DEMO</span></div><h3>Cortensor-OpenMinion Auditor</h3><p>Read-only Solana Mainnet SPL mint and freeze authority risk auditor powered by OpenMinion v0.1.27.</p><ul class="card-meta"><li>OpenMinion v0.1.27</li><li>Solana Mainnet RPC</li><li>READ_ONLY Policy</li></ul><div class="card-actions"><a href="https://github.com/Obi1Web3/cortensor-minion-auditor" target="_blank" rel="noopener">open repo &rarr;</a>
-      <article class="project-card" data-pcat="ai"><div class="card-head"><span class="card-index">19</span><span class="card-status live">LIVE DEMO</span></div><h3>Terminal 3 Agent Escrow</h3><p>Privacy-preserving autonomous agent task escrow combining off-chain Verifiable Credential nullifiers with Go HTTP gateway.</p><ul class="card-meta"><li>DID / VC Nullifiers</li><li>Go Gateway :8080</li><li>Zero-PII Escrow</li></ul><div class="card-actions"><a href="https://github.com/Obi1Web3/terminal3-agent-escrow" target="_blank" rel="noopener">open repo &rarr;</a>
-      <article class="project-card" data-pcat="ai"><div class="card-head"><span class="card-index">20</span><span class="card-status live">LIVE DEMO</span></div><h3>Gnome Tavern Quest Board</h3><p>On-chain autonomous quest and micro-bounty escrow realm in Gno with Proof-of-Personhood nullifier replay protection.</p><ul class="card-meta"><li>Gno.land Realm</li><li>chain/banker Escrow</li><li>Gas Profiled</li></ul><div class="card-actions"><a href="https://github.com/Obi1Web3/gno-gnome-tavern" target="_blank" rel="noopener">open repo &rarr;</a>
-      <article class="project-card" data-pcat="ai"><div class="card-head"><span class="card-index">21</span><span class="card-status live">LIVE DEMO</span></div><h3>Shadow-Mode RAG Support Bot</h3><p>Zero-dependency Telegram HITL support agent grounded in local Markdown docs with anti-phishing guardrails.</p><ul class="card-meta"><li>Telegram HITL</li><li>Zero-Dep RAG</li><li>Anti-Phishing</li></ul><div class="card-actions"><a href="https://github.com/Obi1Web3/web3-ecosystem-grants-portfolio" target="_blank" rel="noopener">open repo &rarr;</a>
-      <a class="project-card" data-pcat="web3" href="https://github.com/BYTEX-TRADE/bytex/issues/2657" target="_blank" rel="noopener">
-        <div class="card-head"><span class="card-index">22</span><span class="card-status live">65/65 PASSED</span></div>
-        <h3>BYTEX Live Venue Verification</h3>
-        <p>End-to-end deterministic EMA cross backtest and 65/65 live public market-data venue adapter checks across 8 exchanges on .NET 10.0.405.</p>
-        <ul class="card-meta">
-          <li>.NET 10.0.405</li>
-          <li>65/65 Live Venues</li>
-          <li>DoraHacks Report</li>
-        </ul>
-        <span class="card-link">view report &rarr;</span>
-      </a>
-    </div>
+<div class="card-head"><span class="card-index">03</span><span class="card-status live">FEATURED ARCHIVE</span></div>
+<h3>Stephen Nicol Fine Art Archive</h3>
+<p>Experimental realist painter’s international exhibition history, selected works, commissions, and acquisition inquiries.</p>
+<ul class="card-meta">
+<li>40+ Years Exhibiting</li>
+<li>195 Featured Works</li>
+<li>Trade &amp; Collector Inquiries</li>
+</ul>
+<div class="card-actions">
+<a href="stephen-nicol.html">open archive →</a>
+</div></article>
+      <article class="project-card" data-pcat="client">
+<div class="card-head"><span class="card-index">04</span><span class="card-status live">EDTECH LMS</span></div>
+<h3>Global English &amp; STEM Video Academy</h3>
+<p>Turnkey CEFR Pre-A1/A1 ESL, Phonics, and Primary Science &amp; Maths video learning platform with multi-language WebVTT captions (EN/VI/KM), interactive quizzes, and B2B school license key gating.</p>
+<ul class="card-meta">
+<li>EN · Tiếng Việt · ខ្មែរ</li>
+<li>Zero-PII School Keys</li>
+<li>Automated MP4 Pipeline</li>
+</ul>
+<div class="card-actions">
+<a href="https://obi1web3.github.io/global-english-academy/" rel="noopener" target="_blank">open academy →</a>
 
-    <p class="prompt">root@obi1web3:~$ ls ~/links  <a href="store.html">store</a> &middot; <a href="services.html">services</a></p>
-    <p>
-      <a href="https://github.com/obi1web3">github</a> &middot;
-      <a href="https://x.com/Obi1Web3">x</a> &middot;
+
+
+
+
+
+
+
+
+
+
+
+</div></article>
+      <a class="project-card" data-pcat="ai" href="https://github.com/Obi1Web3/icm-services/tree/audit/invariant-suites" rel="noopener" target="_blank"><div class="card-head"><span class="card-index">05</span><span class="card-status research">AUDIT</span></div><h3>Avalanche ICM Invariant Suites</h3><p>Stateful Foundry invariant and fuzzing harnesses auditing cross-chain Teleporter messaging, replay protection, and fee accounting.</p><ul class="card-meta"><li>Foundry Invariants</li><li>Cross-Chain ICM</li><li>Commit d77b29efe</li></ul><span class="card-link">open repo →</span></a>
+      <a class="project-card" data-pcat="web3" href="https://github.com/Obi1Web3/DATAGRAM-NETWORK-CLI" rel="noopener" target="_blank">
+<div class="card-head">
+<span class="card-index">06</span>
+<span class="card-status live">SHIPPED</span>
+</div>
+<h3>Datagram Network CLI</h3>
+<p>Cross-platform DePIN node readiness diagnostics for Linux and Windows, with an upstream pull request to the original project.</p>
+<ul class="card-meta">
+<li>v0.2.0-alpha</li>
+<li>Upstream PR #1</li>
+<li>Bash + PowerShell</li>
+</ul>
+<span class="card-link">open repo →</span>
+</a>
+      <a class="project-card" data-pcat="ai" href="https://github.com/Obi1Web3/applied-security-and-dev-labs" rel="noopener" target="_blank">
+<div class="card-head">
+<span class="card-index">07</span>
+<span class="card-status live">ACTIVE</span>
+</div>
+<h3>Applied Security &amp; Dev Labs</h3>
+<p>Hands-on labs covering production deployment, automated reconnaissance, and MCP trading agents.</p>
+<ul class="card-meta">
+<li>3 structured labs</li>
+<li>CI/CD + recon</li>
+<li>Next.js + Python</li>
+</ul>
+<span class="card-link">open repo →</span>
+</a>
+      <a class="project-card" data-pcat="ai" href="https://github.com/Obi1Web3/humanity-sybil-starter" rel="noopener" target="_blank">
+<div class="card-head">
+<span class="card-index">08</span>
+<span class="card-status live">VERIFIED</span>
+</div>
+<h3>Humanity Sybil Starter</h3>
+<p>Proof-of-humanity authentication with OAuth 2.0 PKCE and on-chain one-human, one-claim gating.</p>
+<ul class="card-meta">
+<li>Humanity Testnet</li>
+<li>Chain ID 7080969</li>
+<li>Verified contract</li>
+</ul>
+<span class="card-link">open repo →</span>
+</a>
+      <a class="project-card" data-pcat="web3" href="https://github.com/Obi1Web3/lordship-stREALMS" rel="noopener" target="_blank">
+<div class="card-head">
+<span class="card-index">09</span>
+<span class="card-status research">RESEARCH</span>
+</div>
+<h3>lordship-stREALMS</h3>
+<p>Solidity architecture inspection and contract sizing analysis for stRealms and veLords.</p>
+<ul class="card-meta">
+<li>BibliothecaDAO fork</li>
+<li>Storage layout</li>
+<li>Access control</li>
+</ul>
+<span class="card-link">open repo →</span>
+</a>
+      <a class="project-card" data-pcat="ai" href="https://github.com/Obi1Web3/delphi-evidence-miner" rel="noopener" target="_blank">
+<div class="card-head">
+<span class="card-index">10</span>
+<span class="card-status live">10/10</span>
+</div>
+<h3>Delphi Evidence Miner</h3>
+<p>Competition evidence pipeline delivering judged submissions across multiple prediction markets.</p>
+<ul class="card-meta">
+<li>10/10 accepted</li>
+<li>9+ markets</li>
+<li>0 strikes</li>
+</ul>
+<span class="card-link">open repo →</span>
+</a>
+      <a class="project-card" data-pcat="ai" href="https://github.com/Obi1Web3/brevis-arca-ai-workflow" rel="noopener" target="_blank">
+<div class="card-head">
+<span class="card-index">11</span>
+<span class="card-status paused">CONFIGURED</span>
+</div>
+<h3>Brevis Arca AI Workflow</h3>
+<p>Verifiable AI coding session workflow with identity linking and a USDC payout pipeline.</p>
+<ul class="card-meta">
+<li>Codex CLI</li>
+<li>GitHub OAuth</li>
+<li>USDC payouts</li>
+</ul>
+<span class="card-link">open repo →</span>
+</a>
+      <a class="project-card" data-pcat="ai" href="https://github.com/Obi1Web3/sol-longtail-radar" rel="noopener" target="_blank">
+<div class="card-head">
+<span class="card-index">12</span>
+<span class="card-status shipped">SHIPPED</span>
+</div>
+<h3>sol-longtail-radar</h3>
+<p>Zero-dependency CoinGecko × Solana long-tail token discovery and on-chain SPL authority risk scanner.</p>
+<ul class="card-meta">
+<li>CoinGecko + RPC</li>
+<li>SPL risk audit</li>
+<li>Python stdlib</li>
+</ul>
+<span class="card-link">open repo →</span>
+</a>
+      <a class="project-card" data-pcat="web3" href="https://github.com/Obi1Web3/gno-sybil-gate" rel="noopener" target="_blank">
+<div class="card-head">
+<span class="card-index">13</span>
+<span class="card-status verified">GRANT PR #21</span>
+</div>
+<h3>gno-sybil-gate</h3>
+<p>Reusable Proof-of-Personhood Gno package (p/sybilgate), PKCE attestation signer, and DAO governance realm.</p>
+<ul class="card-meta">
+<li>gno.land VM</li>
+<li>OAuth2 PKCE</li>
+<li>AVL nullifiers</li>
+</ul>
+<span class="card-link">open repo →</span>
+</a>
+      <a class="project-card" data-pcat="ai" href="https://github.com/Obi1Web3/daejin-dogeos-oracle-wrapper" rel="noopener" target="_blank">
+<div class="card-head">
+<span class="card-index">14</span>
+<span class="card-status live">LIVE SYNC</span>
+</div>
+<h3>Daejin &amp; DogeOS Wrapper</h3>
+<p>Automated multi-wallet telemetry ledger and DogeOS Chikyū Testnet oracle-anchored prediction market verifier.</p>
+<ul class="card-meta">
+<li>Chain ID 6281971</li>
+<li>TypeScript + Python</li>
+<li>GitHub Actions</li>
+</ul>
+<span class="card-link">open repo →</span>
+</a>
+      <a class="project-card" data-pcat="ai" href="https://github.com/Obi1Web3/solana-ai-kit-skill" rel="noopener" target="_blank">
+<div class="card-head">
+<span class="card-index">15</span>
+<span class="card-status shipped">SHIPPED</span>
+</div>
+<h3>Solana DeFi &amp; Risk Skill</h3>
+<p>Modular SKILL.md and zero-dependency Python CLI for AI coding agents to audit SPL mints and Jupiter quotes.</p>
+<ul class="card-meta">
+<li>Agent SKILL.md</li>
+<li>Jupiter v1</li>
+<li>Zero-dep CLI</li>
+</ul>
+<span class="card-link">open repo →</span>
+</a>
+      <a class="project-card" data-pcat="ai" href="https://github.com/Obi1Web3/stellar-agent-gate" rel="noopener" target="_blank">
+<div class="card-head">
+<span class="card-index">16</span>
+<span class="card-status live">APPROVED</span>
+</div>
+<h3>stellar-agent-gate</h3>
+<p>Sybil-protected AI agent bounty settlement and x402 payment gate with SHA-256 scoped nullifiers on Stellar Testnet.</p>
+<ul class="card-meta">
+<li>Stellar Testnet</li>
+<li>x402 + Go SDK</li>
+<li>DoraHacks Approved</li>
+</ul>
+<span class="card-link">open repo →</span>
+</a>
+      <article class="project-card" data-pcat="ai"><div class="card-head"><span class="card-index">17</span><span class="card-status live">LIVE DEMO</span></div><h3>Bytex Go Orderbook</h3><p>Deterministic, thread-safe limit order book and price-time matching engine in Go with HTTP Top-of-Book API.</p><ul class="card-meta"><li>0 B/op (0 allocs)</li><li>65,536 Price Ticks</li><li>Go HTTP :8084</li></ul><div class="card-actions"><a href="https://github.com/Obi1Web3/bytex-go-orderbook" rel="noopener" target="_blank">open repo →</a>
+</div></article>
+      <article class="project-card" data-pcat="ai"><div class="card-head"><span class="card-index">18</span><span class="card-status live">LIVE DEMO</span></div><h3>Cortensor-OpenMinion Auditor</h3><p>Read-only Solana Mainnet SPL mint and freeze authority risk auditor powered by OpenMinion v0.1.27.</p><ul class="card-meta"><li>OpenMinion v0.1.27</li><li>Solana Mainnet RPC</li><li>READ_ONLY Policy</li></ul><div class="card-actions"><a href="https://github.com/Obi1Web3/cortensor-minion-auditor" rel="noopener" target="_blank">open repo →</a>
+</div></article>
+      <article class="project-card" data-pcat="ai"><div class="card-head"><span class="card-index">19</span><span class="card-status live">LIVE DEMO</span></div><h3>Terminal 3 Agent Escrow</h3><p>Privacy-preserving autonomous agent task escrow combining off-chain Verifiable Credential nullifiers with Go HTTP gateway.</p><ul class="card-meta"><li>DID / VC Nullifiers</li><li>Go Gateway :8080</li><li>Zero-PII Escrow</li></ul><div class="card-actions"><a href="https://github.com/Obi1Web3/terminal3-agent-escrow" rel="noopener" target="_blank">open repo →</a>
+</div></article>
+      <article class="project-card" data-pcat="ai"><div class="card-head"><span class="card-index">20</span><span class="card-status live">LIVE DEMO</span></div><h3>Gnome Tavern Quest Board</h3><p>On-chain autonomous quest and micro-bounty escrow realm in Gno with Proof-of-Personhood nullifier replay protection.</p><ul class="card-meta"><li>Gno.land Realm</li><li>chain/banker Escrow</li><li>Gas Profiled</li></ul><div class="card-actions"><a href="https://github.com/Obi1Web3/gno-gnome-tavern" rel="noopener" target="_blank">open repo →</a>
+</div>
+</article>
+      <article class="project-card" data-pcat="ai"><div class="card-head"><span class="card-index">21</span><span class="card-status live">LIVE DEMO</span></div><h3>Shadow-Mode RAG Support Bot</h3><p>Zero-dependency Telegram HITL support agent grounded in local Markdown docs with anti-phishing guardrails.</p><ul class="card-meta"><li>Telegram HITL</li><li>Zero-Dep RAG</li><li>Anti-Phishing</li></ul><div class="card-actions"><a href="https://github.com/Obi1Web3/web3-ecosystem-grants-portfolio" rel="noopener" target="_blank">open repo →</a>
+
+</div>
+<p class="prompt">root@obi1web3:~$ ls ~/links  <a href="store.html">store</a> · <a href="services.html">services</a></p>
+<p>
+<a href="https://github.com/obi1web3">github</a> ·
+      <a href="https://x.com/Obi1Web3">x</a> ·
       <a href="mailto:obiwan.john.kennedy@gmail.com">email</a>
-    </p>
-
-    <p class="prompt">root@obi1web3:~$ <span class="cursor"></span></p>
-  </div>
-</main>
-  <script>
+</p>
+<p class="prompt">root@obi1web3:~$ <span class="cursor"></span></p>
+</article>
+      <a class="project-card" data-pcat="web3" href="https://github.com/BYTEX-TRADE/bytex/issues/2657" rel="noopener" target="_blank">
+<div class="card-head"><span class="card-index">22</span><span class="card-status live">65/65 PASSED</span></div>
+<h3>BYTEX Live Venue Verification</h3>
+<p>End-to-end deterministic EMA cross backtest and 65/65 live public market-data venue adapter checks across 8 exchanges on .NET 10.0.405.</p>
+<ul class="card-meta">
+<li>.NET 10.0.405</li>
+<li>65/65 Live Venues</li>
+<li>DoraHacks Report</li>
+</ul>
+<span class="card-link">view report →</span>
+</a>
+    </div></div></main>
+<script>
     (function() {
       const phrases = [
         "Full-Stack E-Commerce Storefronts & CMS",
@@ -548,17 +580,3 @@
   </script>
 </body>
 </html>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
